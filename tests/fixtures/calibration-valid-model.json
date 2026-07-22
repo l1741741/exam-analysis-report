@@ -1,0 +1,13 @@
+{
+  "scoring_basis": "marked",
+  "total_full_mark": 26,
+  "reported_total": 19,
+  "sections": [
+    {"name": "阅读", "full_mark": 18, "earned_mark": 11},
+    {"name": "默写", "full_mark": 8, "earned_mark": 8}
+  ],
+  "targets": [
+    {"name": "阅读", "target_mark": 14, "gain_mark": 3},
+    {"name": "默写", "target_mark": 8, "gain_mark": 0}
+  ]
+}

@@ -1,0 +1,4 @@
+interface:
+  display_name: "试卷分析报告"
+  short_description: "分析单个初高中学生的试卷与答题卡，输出教师口吻 Word 报告。"
+  default_prompt: "使用 $exam-analysis-report，根据试卷、答题卡和评分依据，为一名学生生成核分准确的 Word 试卷分析报告。"

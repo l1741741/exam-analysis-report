@@ -1,0 +1,55 @@
+{
+  "student_name": "王子妍",
+  "report_title": "王子妍 — 高一语文期末练习试卷分析报告",
+  "output_filename": "王子妍 — 高一语文期末练习试卷分析报告.docx",
+  "score_table": [
+    {
+      "name": "阅读",
+      "full_mark": 18,
+      "earned_mark": 11,
+      "lost_mark": 7,
+      "score_rate": 61.1,
+      "report_text": "| 阅读 | 18 | 11 | 61.1% | 7 |"
+    },
+    {
+      "name": "默写",
+      "full_mark": 8,
+      "earned_mark": 8,
+      "lost_mark": 0,
+      "score_rate": 100.0,
+      "report_text": "| 默写 | 8 | 8 | 100.0% | 0 |"
+    }
+  ],
+  "total_row": {
+    "full_mark": 26,
+    "earned_mark": 19,
+    "lost_mark": 7,
+    "score_rate": 73.1,
+    "report_text": "| 合计 | 26 | 19 | 73.1% | 7 |"
+  },
+  "target_claims": [
+    {
+      "name": "阅读",
+      "kind": "gain",
+      "current_mark": 11,
+      "target_mark": 14,
+      "gain_mark": 3,
+      "report_text": "阅读板块由 11 分提高到 14 分，增加 3 分。"
+    },
+    {
+      "name": "默写",
+      "kind": "gain",
+      "current_mark": 8,
+      "target_mark": 8,
+      "gain_mark": 3,
+      "report_text": "默写至少多拿 3 分。"
+    }
+  ],
+  "diagnoses": [
+    {
+      "section": "阅读",
+      "evidence": "阅读主观题的评分显示，答题依据没有展开。",
+      "report_text": "阅读题失分主要在答题依据没有展开。"
+    }
+  ]
+}

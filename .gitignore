@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+.DS_Store
+
+# Do not commit student materials or generated reports.
+*.docx
+*.pdf
+*.png
+*.jpg
+*.jpeg

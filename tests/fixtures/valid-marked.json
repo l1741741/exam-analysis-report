@@ -1,0 +1,13 @@
+{
+  "scoring_basis": "marked",
+  "total_full_mark": 10,
+  "reported_total": 8,
+  "sections": [
+    {"name": "基础", "full_mark": 4, "earned_mark": 4},
+    {"name": "应用", "full_mark": 6, "earned_mark": 4}
+  ],
+  "targets": [
+    {"name": "基础", "target_mark": 4, "gain_mark": 0},
+    {"name": "应用", "target_mark": 5, "gain_mark": 1}
+  ]
+}
